@@ -1,0 +1,23 @@
+# JeevanLine – Final Submission Checklist
+
+- [ ] Public GitHub repository created (`jeevanline-emergency-assistance`)
+- [x] Source code uploaded / organized cleanly (`frontend/`, `backend/`, `public/`, `submission/`)
+- [x] At least 300 lines of meaningful original code
+- [x] `Dockerfile` included
+- [x] `docker-compose.yml` included
+- [ ] App tested with `docker compose up --build` on a machine with Docker Desktop running
+- [x] App opens on port `3000` (`http://localhost:3000`)
+- [x] Main screen works without secret keys
+- [x] `.env.example` included
+- [x] `.env` file and secrets excluded from GitHub via `.gitignore`
+- [x] `README.md` instructions written and local build/server verified
+- [ ] Voice input tested in Chrome/Edge browser
+- [x] Manual input fallback implemented & verified
+- [x] Emergency report creation, edit, confirm, and cancel implemented
+- [x] GPS and manual location implemented
+- [x] Demo alerts clearly labelled as simulated
+- [x] Pitch deck PDF created (`submission/pitch-deck.pdf`)
+- [x] Three-minute demo script prepared (`submission/youtube-demo-script.md`)
+- [ ] YouTube demo video recorded and uploaded (Public or Unlisted)
+- [ ] Another person has tested the GitHub setup
+- [ ] Final submission links are ready (GitHub Repo + YouTube Video + Pitch Deck PDF)
