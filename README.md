@@ -101,7 +101,8 @@ Then open **http://localhost:3000**.
 No `.env` file or secret API keys are required.
 
 ## 10. Application URL and Port
-- **URL**: `http://localhost:3000`
+- **Live Vercel Demo**: https://jeevanline-emergency-assistance-git-165609-priyanshu094686-4720.vercel.app/
+- **Local URL**: `http://localhost:3000`
 - **Port**: `3000` (bound to `0.0.0.0` inside Docker)
 - **Health Check**: `http://localhost:3000/api/health`
 

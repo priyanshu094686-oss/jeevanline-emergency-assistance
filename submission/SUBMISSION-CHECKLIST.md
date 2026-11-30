@@ -1,6 +1,7 @@
 # JeevanLine – Final Submission Checklist
 
-- [ ] Public GitHub repository created (`jeevanline-emergency-assistance`)
+- [x] Public GitHub repository created (`https://github.com/priyanshu094686-oss/jeevanline-emergency-assistance`)
+- [x] Live Vercel deployment verified (`https://jeevanline-emergency-assistance-git-165609-priyanshu094686-4720.vercel.app/`)
 - [x] Source code uploaded / organized cleanly (`frontend/`, `backend/`, `public/`, `submission/`)
 - [x] At least 300 lines of meaningful original code
 - [x] `Dockerfile` included
